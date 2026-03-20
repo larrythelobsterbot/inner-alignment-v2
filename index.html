@@ -218,14 +218,14 @@
         header.querySelectorAll('.text-stone-900').forEach(el => { el.classList.remove('text-stone-900'); el.classList.add('text-white'); });
         header.querySelectorAll('.border-stone-900').forEach(el => { el.classList.remove('border-stone-900'); el.classList.add('border-white'); });
         const logo = header.querySelector('img');
-        if (logo) logo.style.filter = 'brightness(0) invert(1)';
+        if (logo) logo.style.filter = 'drop-shadow(0 1px 3px rgba(0,0,0,0.4))';
       } else {
         header.classList.remove('bg-transparent', '!backdrop-blur-none');
         header.classList.add('bg-white/90');
         header.querySelectorAll('.text-white').forEach(el => { el.classList.remove('text-white'); el.classList.add('text-stone-900'); });
         header.querySelectorAll('.border-white').forEach(el => { el.classList.remove('border-white'); el.classList.add('border-stone-900'); });
         const logo = header.querySelector('img');
-        if (logo) logo.style.filter = '';
+        if (logo) logo.style.filter = 'none';
       }
     }, { threshold: 0.1 });
     observer.observe(hero);
